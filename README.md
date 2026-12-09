@@ -6,4 +6,9 @@ This is a small program to learn addition for children aged 5-12
 
 To cloner the repository...
 
+```python
+
+def(quiz():
+```
+
 
